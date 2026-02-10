@@ -5,7 +5,7 @@ async function testCORS() {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
-                'Origin': 'http://localhost:5173'
+                'Origin': 'https://eucontribuo.com.br'
             },
             body: JSON.stringify({
                 amount: 10,
