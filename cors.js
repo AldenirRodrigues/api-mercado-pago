@@ -5,12 +5,12 @@ async function testCORS() {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
-                'Origin': 'https://eucontribuo.com.br'
+                'Origin': ''
             },
             body: JSON.stringify({
                 amount: 10,
                 description: 'Teste CORS',
-                idempotency_key: '5901aed3-38da-45f7-a7ec-80e59845f8b1'
+                idempotency_key: ''
             })
         });
         
