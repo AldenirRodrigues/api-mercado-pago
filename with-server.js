@@ -26,7 +26,7 @@ setTimeout(async () => {
             body: JSON.stringify({
                 amount: 10,
                 description: 'Teste de autenticação',
-                idempotency_key: '5901aed3-38da-45f7-a7ec-80e59845f8b1'
+                idempotency_key: ''
             })
         });
 
