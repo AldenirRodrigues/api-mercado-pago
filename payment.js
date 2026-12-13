@@ -11,7 +11,7 @@ async function testPayment() {
             body: JSON.stringify({
                 amount: 10.50,
                 description: 'Doação teste',
-                idempotency_key: '5901aed3-38da-45f7-a7ec-80e59845f8b1'
+                idempotency_key: ''
             })
         });
         
