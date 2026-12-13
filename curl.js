@@ -17,7 +17,7 @@ setTimeout(() => {
         '-X', 'POST',
         'http://localhost:3001/api/create-pix-payment',
         '-H', 'Content-Type: application/json',
-        '-d', '{"amount":10,"description":"Teste","idempotency_key":"5901aed3-38da-45f7-a7ec-80e59845f8b1"}'
+        '-d', '{"amount":10,"description":"Teste","idempotency_key":""}'
     ], {
         stdio: 'pipe',
         cwd: process.cwd()
